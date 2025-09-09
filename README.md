@@ -1,2 +1,2 @@
 # To-Do-List-application
-A simple and efficient to-do list application to help organize daily tasks
+Simple yet insightful coding project that helps manage daily tasks by allowing users to categorize their to-do items and analyze task patterns using basic data science concepts.
