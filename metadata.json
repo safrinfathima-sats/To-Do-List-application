@@ -1,0 +1,8 @@
+{
+  "name": "Smart Categorized To-Do List",
+  "description": "Manage tasks categorized by College, Tuition, Personal, and more with priority tracking, completion status, CSV import/export, and visual data statistics.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
